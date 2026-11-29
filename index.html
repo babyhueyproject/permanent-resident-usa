@@ -220,7 +220,7 @@ $('download').addEventListener('click',async()=>{
    const file=new File([blob],'fictional-green-card-specimen.png',{type:'image/png'});
    try{
      if(navigator.share && navigator.canShare && navigator.canShare({files:[file]})){
-       await navigator.share({files:[file],title:'Green Card Simulator',text:'Yuk Pindah Negara! https://babyhueyproject.github.io/permanent-resident-usa/',url:'https://babyhueyproject.github.io/permanent-resident-usa/'});
+       await navigator.share({files:[file],title:'Green Card Simulator',text:'Yuk Pindah Negara!',url:'https://babyhueyproject.github.io/permanent-resident-usa/'});
      }else{
        const url=URL.createObjectURL(blob);
        const a=document.createElement('a');a.href=url;a.download='fictional-green-card-specimen.png';a.click();
